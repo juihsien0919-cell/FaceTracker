@@ -1,5 +1,5 @@
 package com.example.facetracker;
-
+import androidx.appcompat.app.AppCompatActivity;
 import android.Manifest;
 import android.content.pm.PackageManager;
 import android.graphics.Rect;
@@ -29,7 +29,7 @@ import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-public class MainActivity extends Activity {
+public class MainActivity extends AppCompatActivity {
     private static final int REQUEST_CAMERA = 10;
     private PreviewView previewView;
     private FaceOverlay overlay;
